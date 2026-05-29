@@ -21,4 +21,4 @@ How To Run
 npm install
 npm start
 
-GitHub link: 
+GitHub link: https://github.com/Likhithpsdas17/shoppyGlobe-backend.git
